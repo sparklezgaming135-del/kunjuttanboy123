@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sparklez Red Server</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Segoe UI',sans-serif;
+  color:white;
+  background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.9)),
+    url("bg.jpg") center/cover no-repeat fixed;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:15px;
+  background:rgba(0,0,0,.6);
+  backdrop-filter:blur(10px);
+  text-align:center;
+  z-index:10;
+}
+nav a{
+  color:#ff2d2d;
+  margin:12px;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:17px;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+.hero h1{
+  font-size:4.2rem;
+  text-shadow:0 0 30px red;
+}
+.hero p{
+  margin-top:15px;
+  font-size:1.3rem;
+  opacity:.9;
+}
+.hero button{
+  margin-top:35px;
+  padding:18px 55px;
+  border:none;
+  border-radius:40px;
+  background:linear-gradient(90deg,#ff2d2d,#ff0000);
+  color:white;
+  font-size:18px;
+  font-weight:bold;
+  box-shadow:0 0 40px red;
+  cursor:pointer;
+}
+
+/* SECTION */
+section{
+  padding:100px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+section h2{
+  font-size:3rem;
+  text-align:center;
+  margin-bottom:40px;
+  text-shadow:0 0 20px red;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+/* CARD */
+.card{
+  background:rgba(0,0,0,.7);
+  border-radius:25px;
+  padding:30px;
+  box-shadow:0 0 40px rgba(255,0,0,.4);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 70px rgba(255,0,0,.8);
+}
+.card h3{
+  color:#ff2d2d;
+  margin-bottom:10px;
+}
+.card p{
+  line-height:1.7;
+  opacity:.9;
+}
+
+/* MUSIC BUTTON */
+.music-btn{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:linear-gradient(90deg,#ff0000,#ff2d2d);
+  padding:15px 30px;
+  border-radius:40px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 0 30px red;
+  z-index:999;
+}
+
+/* SOCIAL BUTTONS */
+.social-btn{
+  display:inline-block;
+  margin:10px;
+  padding:15px 35px;
+  border-radius:30px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 0 30px red;
+}
+.insta{background:#ff2d2d}
+.yt{background:#ff0000}
+.dis{background:#b30000}
+
+/* FOOTER */
+footer{
+  padding:50px;
+  text-align:center;
+  background:rgba(0,0,0,.8);
+  opacity:.8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#server">Server</a>
+  <a href="#features">Features</a>
+  <a href="#about">About</a>
+  <a href="https://www.instagram.com/mhd__sabeeh__x/" target="_blank">Instagram</a>
+  <a href="https://www.youtube.com/@DarkAchaayan" target="_blank">YouTube</a>
+  <a href="https://discord.gg/ySQXC8bSF4" target="_blank">Discord</a>
+</nav>
+
+<div class="hero" id="home">
+  <h1>🔥 SPARKLEZ RED SERVER 🔥</h1>
+  <p>Hardcore • Mass • Red Zone</p>
+  <button onclick="startMusic()">ENTER THE ZONE</button>
+</div>
+
+<section id="server">
+  <h2>🚀 SERVER POWER</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>⚡ Extreme Energy</h3>
+      <p>Pure red zone vibe with hardcore attitude.</p>
+    </div>
+    <div class="card">
+      <h3>🎮 Gaming Domination</h3>
+      <p>Gaming clips, talks and domination mode.</p>
+    </div>
+    <div class="card">
+      <h3>👑 Admin Strength</h3>
+      <p>Strong admins with power & respect.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <h2>🔥 FEATURES</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🔴 Red Theme</h3>
+      <p>Full red & black mass style design.</p>
+    </div>
+    <div class="card">
+      <h3>📱 Responsive</h3>
+      <p>Mobile, PC, Tablet – all support.</p>
+    </div>
+    <div class="card">
+      <h3>⚡ Fast</h3>
+      <p>Pure HTML – lightning fast.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>👑 ABOUT</h2>
+  <div class="card" style="text-align:center">
+    <p>
+      Welcome to <b>Sparklez Red Server</b> 🔥<br><br>
+      This is not a normal server.<br>
+      This is a <b>MASS RED ZONE</b> 😈
+    </p>
+
+    <br><br>
+
+    <a class="social-btn insta" href="https://www.instagram.com/mhd__sabeeh__x/" target="_blank">📸 Instagram</a>
+    <a class="social-btn yt" href="https://www.youtube.com/@DarkAchaayan" target="_blank">▶️ YouTube</a>
+    <a class="social-btn dis" href="https://discord.gg/ySQXC8bSF4" target="_blank">💬 Discord</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Sparklez Red Server | Darkside Mode
+</footer>
+
+<!-- MUSIC (GitHub Pages safe path) -->
+<audio id="bgMusic" loop>
+  <source src="DarksideAMVAnimeMix.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-btn" onclick="toggleMusic()">🎵 DARKSIDE</div>
+
+<script>
+let playing=false;
+
+function startMusic(){
+  toggleMusic();
+  location.href="#server";
+}
+
+function toggleMusic(){
+  const music=document.getElementById("bgMusic");
+  if(!playing){
+    music.volume=0.7;
+    music.play().catch(()=>{});
+    playing=true;
+  }else{
+    music.pause();
+    playing=false;
+  }
+}
+</script>
+
+</body>
+</html>
